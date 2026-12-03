@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+mlruns/
+mlflow.db
+reports/packaged_predictions.csv
+reports/api_request_example.json
